@@ -1,6 +1,6 @@
 - name: "ping the server"
-  hosts: frontend # Which server you are connecting to
-  # List of tasks/collections/modules
+  hosts: frontend # Which server you are connecting to in the production
+  # List of tasks/collections/modules/repos
   tasks:
   - name: ping
     ansible.builtin.ping:
