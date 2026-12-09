@@ -16,6 +16,6 @@
     ansible.builtin.debug:
       msg: "Hello from PLAY-02 and TASK-01"
 
-#   - name: PLAY-02 and TASK-02
-#     ansible.builtin.debug:
-#       msg: "Hello from PLAY-02 and TASK-02"
+  - name: PLAY-02 and TASK-02
+    ansible.builtin.debug:
+      msg: "Hello from PLAY-02 and TASK-02"
