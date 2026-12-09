@@ -1,10 +1,10 @@
 - name: play level variables
   hosts: local
-  connection: local # Ansible  will connect to Local
+  connection: local # Ansible will be Connecting to the LocalHost
   vars:
     COURSE: Ansible
     DURATION: 10HRS
-    Trainer: Sivakumar reddy
+    TRAINER: Sivakumar reddy
   tasks:
   - name: print the course info
     ansible.builtin.debug:
