@@ -1,6 +1,6 @@
 - name: install and start nginx
   hosts: frontend
-  become: yes
+  become: no
   tasks:
   - name: install nginx
     ansible.builtin.package:
@@ -11,4 +11,4 @@
     ansible.builtin.service:
       name: nginx
       state: started
-      enabled: no
+      enabled: yes
